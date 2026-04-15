@@ -1,0 +1,7 @@
+{
+    "host": "http://your-sensors-host:port",
+    "api_key": "your-api-key",
+    "project_name": "your-project-name",
+    "project_id": 1,
+    "physical_schema_name": "events"
+}

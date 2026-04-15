@@ -1,0 +1,7 @@
+config.json
+*.xlsx
+*.html
+*.zip
+*.mp4
+__pycache__/
+*.pyc
